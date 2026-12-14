@@ -1,8 +1,8 @@
-# PRIVACY_POLICY（隐私政策草案）
+# CNC Path Privacy Policy（隐私政策）
 
-Version（版本）: V1.4  
+Version（版本）: V1.6<br>
 Status（状态）: Published（已发布）  
-Last Update（最后更新）: 2026-08-09
+Last Update（最后更新）: 2026-12-14
 
 ---
 
@@ -70,15 +70,23 @@ Deleting the app may remove locally stored CNC Path data unless the user has exp
 
 ---
 
-# 5. Sharing and Export（分享与导出）
+# 5. iCloud, Sharing and Export（iCloud、分享与导出）
 
-Users may explicitly create or restore a private Program Library backup through Apple iCloud. This optional feature uses the user's Apple account and the app's private iCloud container. CNC Path does not operate that service or require it for basic local use.
+Starting with CNC Path 1.0.15, you can enable iCloud sync and safety backups separately. Both are off on a new installation. Updating the app preserves your previous automatic backup setting. Both features use the app’s private iCloud container under your Apple Account and count toward your iCloud storage.
 
-用户可以主动通过 Apple iCloud 创建或恢复程序库私有备份。该可选功能使用用户的 Apple 账户和 App 私有 iCloud 容器。CNC Path 不运营该服务，基础本地功能也不要求使用该服务。
+自 CNC Path 1.0.15 起，您可以分别开启 iCloud 同步和安全备份。全新安装时两项功能默认关闭。升级时保留您原有的自动备份设置。两项功能均使用您 Apple 账户下的 App 私有 iCloud 容器，占用您的 iCloud 储存空间。
 
-Apple's terms and privacy practices apply to iCloud. Users may leave iCloud backup unused and can export files separately.
+When you turn on sync, programs, folders and settings saved with each program sync across devices that use the same Apple Account and have sync turned on. Moving items to the Trash, restoring them and permanently deleting them also sync across these devices. Offline devices receive changes when they reconnect. You cannot recover permanently deleted items from the Trash.
 
-iCloud 适用 Apple 的条款与隐私规则。用户可以不使用 iCloud 备份，也可以另行导出文件。
+开启同步后，程序、文件夹及随程序保存的配置会自动同步到同一 Apple 账户下已开启同步的设备。移入回收站、恢复和永久删除也会同步到这些设备。离线设备联网后会同步这些变化。永久删除后无法从回收站恢复。
+
+Drawings do not sync automatically. You can choose to include them in safety backups. Turning off sync leaves your backup settings and existing backups intact.
+
+图纸不自动同步，只有在您另行选择时才纳入安全备份。关闭同步不会改变备份设置，也不会删除已有备份。
+
+Apple’s terms and privacy practices apply to iCloud. You can use the app locally and export files without enabling iCloud.
+
+iCloud 适用 Apple 的条款与隐私规则。您可以在本机使用 App 并导出文件，无需开启 iCloud。
 
 CNC Path shares or exports content only after a user initiates an export or system Share action.
 
@@ -139,3 +147,4 @@ Privacy policy URL（隐私政策网址）: `https://innexspace-zhang.github.io/
 | V1.2 | 2026-07-19 | Published the bilingual Privacy Policy and recorded its stable HTTPS URL.（发布双语隐私政策并记录稳定 HTTPS 网址。） |
 | V1.3 | 2026-07-19 | Corrected the data-handling description to disclose the optional user-initiated private Program Library backup through Apple iCloud.（修正数据处理说明，披露用户主动使用的 Apple iCloud 程序库私有备份。） |
 | V1.4 | 2026-08-09 | Migrated the published bilingual policy to the verified GitHub Pages URL and unified the support address as `innexspace@icloud.com`.（将公开双语政策迁移至已验证的 GitHub Pages 网址，并将支持邮箱统一为 `innexspace@icloud.com`。） |
+| V1.6 | 2026-12-14 | Clarified optional iCloud sync, backups and cross-device deletion.（补充可选同步、安全备份和跨设备删除说明。） |

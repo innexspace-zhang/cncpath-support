@@ -1,8 +1,8 @@
 # CNC Path Privacy Policy（隐私政策）
 
-Version（版本）: V1.6<br>
+Version（版本）: V1.7<br>
 Status（状态）: Published（已发布）  
-Last Update（最后更新）: 2026-12-14
+Last Update（最后更新）: 2026-12-17
 
 ---
 
@@ -36,21 +36,21 @@ If these practices change in a future version, this policy and the App Store pri
 
 # 3. Camera, Photos, and OCR（相机、照片与 OCR）
 
-CNC Path requests camera access only when the user chooses to capture a CNC program image.
+CNC Path requests camera access only when you choose to photograph a CNC program, a drawing or another reference for a program.
 
-只有当用户选择拍摄 CNC 程序图片时，CNC Path 才会请求相机权限。
+只有当您选择拍摄 CNC 程序、图纸或其他程序参考资料时，CNC Path 才会请求相机权限。
 
 CNC Path uses the system photo picker when the user chooses existing images.
 
 当用户选择已有图片时，CNC Path 使用系统照片选择器。
 
-OCR recognition uses Apple Vision on the device. Selected or captured images are processed locally and are not uploaded by the current release.
+OCR uses Apple Vision on your device. CNC Path processes images locally and does not upload them for text recognition.
 
-OCR 识别使用设备上的 Apple Vision。当前版本在本地处理所选或拍摄图片，不会上传图片。
+OCR 使用设备上的 Apple Vision 在本地处理图片。CNC Path 不会为识别文字而上传图片。
 
-Recognized CNC text may be saved to the local Program Library after recognition. Users must manually verify all OCR results.
+You can save recognized CNC text to your local Program Library. You must manually verify all OCR results before saving or using them.
 
-识别出的 CNC 文本可能在识别后保存到本地程序库。用户必须人工核对所有 OCR 结果。
+您可以将识别出的 CNC 文本保存到本地程序库。保存或使用前，您必须人工核对所有 OCR 结果。
 
 ---
 
@@ -104,9 +104,9 @@ CNC programs may contain confidential production information. Users should revie
 
 CNC 程序可能包含保密的生产信息。用户应在导出或分享前检查文件内容。
 
-CNC Path does not provide collision guarantees, machining safety guarantees, or complete real-machine verification.
+CNC Path does not provide collision guarantees, machining safety guarantees, or complete real-machine verification. You must manually verify CNC programs.
 
-CNC Path 不提供碰撞保证、加工安全保证或完整真实机床验证。
+CNC Path 不提供碰撞保证、加工安全保证或完整真实机床验证。您必须人工核对 CNC 程序。
 
 ---
 
@@ -128,13 +128,13 @@ Material changes to this policy will be reflected in an updated policy and, wher
 
 # 9. Contact（联系我们）
 
-The public Privacy Policy is published at the URL below.
+For privacy or support questions, email innexspace@icloud.com.
 
-公开隐私政策已发布至以下网址。
+如有隐私或支持问题，请发送邮件至 innexspace@icloud.com。
 
-Support email（支持邮箱）: `innexspace@icloud.com`
+Public privacy policy URL: https://innexspace-zhang.github.io/cncpath-support/privacy/
 
-Privacy policy URL（隐私政策网址）: `https://innexspace-zhang.github.io/cncpath-support/privacy/`
+公开隐私政策网址：https://innexspace-zhang.github.io/cncpath-support/privacy/
 
 ---
 
@@ -148,3 +148,4 @@ Privacy policy URL（隐私政策网址）: `https://innexspace-zhang.github.io/
 | V1.3 | 2026-07-19 | Corrected the data-handling description to disclose the optional user-initiated private Program Library backup through Apple iCloud.（修正数据处理说明，披露用户主动使用的 Apple iCloud 程序库私有备份。） |
 | V1.4 | 2026-08-09 | Migrated the published bilingual policy to the verified GitHub Pages URL and unified the support address as `innexspace@icloud.com`.（将公开双语政策迁移至已验证的 GitHub Pages 网址，并将支持邮箱统一为 `innexspace@icloud.com`。） |
 | V1.6 | 2026-12-14 | Clarified optional iCloud sync, backups and cross-device deletion.（补充可选同步、安全备份和跨设备删除说明。） |
+| V1.7 | 2026-12-17 | Clarified camera use for program references and on-device OCR. Aligned both languages with the in-app policy.（补充图纸等参考资料拍摄和本地 OCR 处理范围，统一内置与公开中英文政策。） |

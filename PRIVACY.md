@@ -1,6 +1,6 @@
 # CNC Path Privacy Policy（隐私政策）
 
-Version（版本）: V1.7<br>
+Version（版本）: V1.8<br>
 Status（状态）: Published（已发布）  
 Last Update（最后更新）: 2026-12-17
 
@@ -80,9 +80,9 @@ When you turn on sync, programs, folders and settings saved with each program sy
 
 开启同步后，程序、文件夹及随程序保存的配置会自动同步到同一 Apple 账户下已开启同步的设备。移入回收站、恢复和永久删除也会同步到这些设备。离线设备联网后会同步这些变化。永久删除后无法从回收站恢复。
 
-Drawings do not sync automatically. You can choose to include them in safety backups. Turning off sync leaves your backup settings and existing backups intact.
+In versions that support drawing sync, it is off by default. Only after you explicitly agree on this device for the current Apple Account will existing and new images, photos, PDFs, original images used for editing and annotations linked to programs sync with those programs to iCloud, using your iCloud storage. Other devices that opt in also receive updates and removals of those links. You choose separately whether safety backups include drawings. Stopping sync leaves existing cloud data and backup settings intact. Transfers already handed to the system may continue.
 
-图纸不自动同步，只有在您另行选择时才纳入安全备份。关闭同步不会改变备份设置，也不会删除已有备份。
+在支持图纸同步的版本中，图纸默认不同步。只有您在本设备为当前 Apple 账户明确同意后，已有和新增的程序关联图片、照片、PDF、编辑底图和标注才会随程序同步至 iCloud，占用您的云空间。其他同意同步图纸的设备也会收到关联的更新和移除。安全备份是否包含图纸由您另行选择。停止同步不会删除已有云端资料或改变备份设置。已提交给系统的传输可能继续。
 
 Apple’s terms and privacy practices apply to iCloud. You can use the app locally and export files without enabling iCloud.
 
@@ -149,3 +149,4 @@ Public privacy policy URL: https://innexspace-zhang.github.io/cncpath-support/pr
 | V1.4 | 2026-08-09 | Migrated the published bilingual policy to the verified GitHub Pages URL and unified the support address as `innexspace@icloud.com`.（将公开双语政策迁移至已验证的 GitHub Pages 网址，并将支持邮箱统一为 `innexspace@icloud.com`。） |
 | V1.6 | 2026-12-14 | Clarified optional iCloud sync, backups and cross-device deletion.（补充可选同步、安全备份和跨设备删除说明。） |
 | V1.7 | 2026-12-17 | Clarified camera use for program references and on-device OCR. Aligned both languages with the in-app policy.（补充图纸等参考资料拍摄和本地 OCR 处理范围，统一内置与公开中英文政策。） |
+| V1.8 | 2026-12-17 | Explained opt-in drawing sync, linked files and independent backups in supported versions.（明确支持图纸同步版本的授权、资料范围及独立备份。） |

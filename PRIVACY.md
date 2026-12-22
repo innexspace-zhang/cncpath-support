@@ -1,8 +1,7 @@
 # CNC Path Privacy Policy（隐私政策）
 
-Version（版本）: V1.9<br>
 Status（状态）: Published（已发布）  
-Last Update（最后更新）: 2026-12-22
+Last Update（最后更新）: 2026-12-23
 
 ---
 
@@ -88,10 +87,6 @@ Existing safety backups are retained when you turn off Automatic Backup & Sync. 
 
 关闭自动备份与同步后，已有安全备份仍会保留。重新开启同步时，程序库和回收站会自动更新，旧备份不会自动写回本机。
 
-CNC Path 1.0.15 has separate switches for sync and automatic backup. You can choose whether to include drawings in a backup. Older versions may not be able to read backups that store attachments separately after consolidation.
-
-CNC Path 1.0.15 分别提供同步和自动备份开关，可单独选择备份是否包含图纸。旧版可能无法读取新版整理后单独存放附件的备份。
-
 Apple’s terms and privacy practices apply to iCloud. You can use the app locally and export files without enabling iCloud.
 
 iCloud 适用 Apple 的条款与隐私规则。您可以在本机使用 App 并导出文件，无需开启 iCloud。
@@ -143,19 +138,3 @@ For privacy or support questions, email innexspace@icloud.com.
 Public privacy policy URL: https://innexspace-zhang.github.io/cncpath-support/privacy/
 
 公开隐私政策网址：https://innexspace-zhang.github.io/cncpath-support/privacy/
-
----
-
-# 10. Revision Notes（修订记录）
-
-| Version（版本） | Date（日期） | Notes（说明） |
-|---|---|---|
-| V1.0 Draft | 2026-07-17 | Created a bilingual privacy-policy draft based on the current local-only implementation.（基于当前纯本地实现建立双语隐私政策草案。） |
-| V1.1 Draft | 2026-07-17 | Added the monitored support email; the public policy URL remains required.（加入有人维护的支持邮箱；公开政策网址仍待补充。） |
-| V1.2 | 2026-07-19 | Published the bilingual Privacy Policy and recorded its stable HTTPS URL.（发布双语隐私政策并记录稳定 HTTPS 网址。） |
-| V1.3 | 2026-07-19 | Corrected the data-handling description to disclose the optional user-initiated private Program Library backup through Apple iCloud.（修正数据处理说明，披露用户主动使用的 Apple iCloud 程序库私有备份。） |
-| V1.4 | 2026-08-09 | Migrated the published bilingual policy to the verified GitHub Pages URL and unified the support address as `innexspace@icloud.com`.（将公开双语政策迁移至已验证的 GitHub Pages 网址，并将支持邮箱统一为 `innexspace@icloud.com`。） |
-| V1.6 | 2026-12-14 | Clarified optional iCloud sync, backups and cross-device deletion.（补充可选同步、安全备份和跨设备删除说明。） |
-| V1.7 | 2026-12-17 | Clarified camera use for program references and on-device OCR. Aligned both languages with the in-app policy.（补充图纸等参考资料拍摄和本地 OCR 处理范围，统一内置与公开中英文政策。） |
-| V1.8 | 2026-12-17 | Explained opt-in drawing sync, linked files and independent backups in supported versions.（明确支持图纸同步版本的授权、资料范围及独立备份。） |
-| V1.9 | 2026-12-22 | Clarified iCloud controls, device and attachment permissions, Trash and existing backups in 1.0.16.（说明 1.0.16 的 iCloud 开关、设备和附件授权、回收站及已有备份。） |

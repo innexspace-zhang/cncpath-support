@@ -1,8 +1,8 @@
 # CNC Path Privacy Policy（隐私政策）
 
-Version（版本）: V1.8<br>
+Version（版本）: V1.9<br>
 Status（状态）: Published（已发布）  
-Last Update（最后更新）: 2026-12-17
+Last Update（最后更新）: 2026-12-22
 
 ---
 
@@ -72,17 +72,25 @@ Deleting the app may remove locally stored CNC Path data unless the user has exp
 
 # 5. iCloud, Sharing and Export（iCloud、分享与导出）
 
-Starting with CNC Path 1.0.15, you can enable iCloud sync and safety backups separately. Both are off on a new installation. Updating the app preserves your previous automatic backup setting. Both features use the app’s private iCloud container under your Apple Account and count toward your iCloud storage.
+Automatic Backup & Sync turns on iCloud backup and sync together. It is off on a new installation. Updating the app preserves your previous automatic backup setting and sync preference. Both features use the app’s private iCloud container under your Apple Account and count toward your iCloud storage. If you switch Apple Accounts, you must confirm your choices for the new account.
 
-自 CNC Path 1.0.15 起，您可以分别开启 iCloud 同步和安全备份。全新安装时两项功能默认关闭。升级时保留您原有的自动备份设置。两项功能均使用您 Apple 账户下的 App 私有 iCloud 容器，占用您的 iCloud 储存空间。
+您可以通过「自动备份与同步」一起开启 iCloud 备份和同步。全新安装时默认关闭。升级时保留您原有的自动备份设置和同步设置。两项功能均使用您 Apple 账户下的 App 私有 iCloud 容器，占用您的 iCloud 储存空间。本机切换 Apple 账户后，须为新账户重新确认授权。
 
-When you turn on sync, programs, folders and settings saved with each program sync across devices that use the same Apple Account and have sync turned on. Moving items to the Trash, restoring them and permanently deleting them also sync across these devices. Offline devices receive changes when they reconnect. You cannot recover permanently deleted items from the Trash.
+When you turn on sync, programs, folders and settings saved with each program sync across devices that use the same Apple Account and have sync turned on. Moving items to the Trash, restoring them and permanently deleting them also sync across these devices. When sync is off here, moving items to Trash, restoring them or permanently deleting them in Cloud Programs still updates iCloud and devices with sync on. Local programs on this device stay unchanged. Offline devices receive changes when they reconnect. You cannot recover permanently deleted items from the Trash.
 
-开启同步后，程序、文件夹及随程序保存的配置会自动同步到同一 Apple 账户下已开启同步的设备。移入回收站、恢复和永久删除也会同步到这些设备。离线设备联网后会同步这些变化。永久删除后无法从回收站恢复。
+开启同步后，程序、文件夹及随程序保存的配置会自动同步到同一 Apple 账户下已开启同步的设备。移入回收站、恢复和永久删除也会同步到这些设备。即使本机关闭同步，从「云端程序」移入回收站、恢复或永久删除也会更新 iCloud 和其他已开启同步的设备，本机资料保持不变。离线设备联网后会同步这些变化。永久删除后无法从回收站恢复。
 
-In versions that support drawing sync, it is off by default. Only after you explicitly agree on this device for the current Apple Account will existing and new images, photos, PDFs, original images used for editing and annotations linked to programs sync with those programs to iCloud, using your iCloud storage. Other devices that opt in also receive updates and removals of those links. You choose separately whether safety backups include drawings. Stopping sync leaves existing cloud data and backup settings intact. Transfers already handed to the system may continue.
+The Drawings, Photos and PDFs switch is off by default. Only after you explicitly agree on this device for the current Apple Account will existing and new images, photos, PDFs, original images used for editing and annotations linked to programs be included in enabled sync and backup operations, using your iCloud storage. Other devices that opt in also receive updates and removals of those links. Turning this off stops new transfers and keeps existing iCloud data. Transfers already handed to the system may continue.
 
-在支持图纸同步的版本中，图纸默认不同步。只有您在本设备为当前 Apple 账户明确同意后，已有和新增的程序关联图片、照片、PDF、编辑底图和标注才会随程序同步至 iCloud，占用您的云空间。其他同意同步图纸的设备也会收到关联的更新和移除。安全备份是否包含图纸由您另行选择。停止同步不会删除已有云端资料或改变备份设置。已提交给系统的传输可能继续。
+「图纸、照片和 PDF」默认关闭。只有您在本设备为当前 Apple 账户明确同意后，已有和新增的程序关联图片、照片、PDF、编辑底图和标注才会按已开启的功能随程序同步和备份至 iCloud，占用您的云空间。其他同意同步图纸的设备也会收到关联的更新和移除。关闭开关会停止后续传输，保留已有云端资料。已提交给系统的传输可能继续。
+
+Existing safety backups are retained when you turn off Automatic Backup & Sync. Turning sync back on updates the library and Trash without automatically restoring old backups to this device.
+
+关闭自动备份与同步后，已有安全备份仍会保留。重新开启同步时，程序库和回收站会自动更新，旧备份不会自动写回本机。
+
+CNC Path 1.0.15 has separate switches for sync and automatic backup. You can choose whether to include drawings in a backup. Older versions may not be able to read backups that store attachments separately after consolidation.
+
+CNC Path 1.0.15 分别提供同步和自动备份开关，可单独选择备份是否包含图纸。旧版可能无法读取新版整理后单独存放附件的备份。
 
 Apple’s terms and privacy practices apply to iCloud. You can use the app locally and export files without enabling iCloud.
 
@@ -150,3 +158,4 @@ Public privacy policy URL: https://innexspace-zhang.github.io/cncpath-support/pr
 | V1.6 | 2026-12-14 | Clarified optional iCloud sync, backups and cross-device deletion.（补充可选同步、安全备份和跨设备删除说明。） |
 | V1.7 | 2026-12-17 | Clarified camera use for program references and on-device OCR. Aligned both languages with the in-app policy.（补充图纸等参考资料拍摄和本地 OCR 处理范围，统一内置与公开中英文政策。） |
 | V1.8 | 2026-12-17 | Explained opt-in drawing sync, linked files and independent backups in supported versions.（明确支持图纸同步版本的授权、资料范围及独立备份。） |
+| V1.9 | 2026-12-22 | Clarified iCloud controls, device and attachment permissions, Trash and existing backups in 1.0.16.（说明 1.0.16 的 iCloud 开关、设备和附件授权、回收站及已有备份。） |
